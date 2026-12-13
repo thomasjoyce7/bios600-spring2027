@@ -1,0 +1,422 @@
+[
+  {
+    "objectID": "slides/lec-0-welcome.html#welcome-meet-thomas-joyce",
+    "href": "slides/lec-0-welcome.html#welcome-meet-thomas-joyce",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Welcome! Meet Thomas Joyce",
+    "text": "Welcome! Meet Thomas Joyce\n\nThird-year PhD Student, Department of Biostatistics\nBS in Applied Mathematics from the University of Notre Dame, 2024\nOriginally from Bloomington, IN. He/him.\nOffice Hours: TBD and by appointment."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#meet-the-tas",
+    "href": "slides/lec-0-welcome.html#meet-the-tas",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Meet the TAs",
+    "text": "Meet the TAs\n\nWill lead lab sessions, Tuesdays 3:30-4:50, Rosenau Hall 0133\nAdditional TA office hours listed on syllabus."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#check-out-ed-discussion",
+    "href": "slides/lec-0-welcome.html#check-out-ed-discussion",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Check out Ed Discussion",
+    "text": "Check out Ed Discussion\n\nThis semester, you can ask questions about the class in our discussion forum, (Ed Discussion link will be added soon)\nThe link to join will also be posted on our home page in Canvas.\nTake a moment to introduce yourself in the forum! Name, Year + Program, and a fun fact about yourself."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#meet-each-other",
+    "href": "slides/lec-0-welcome.html#meet-each-other",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Meet each other",
+    "text": "Meet each other\nIn groups of 4, share\n\nWhere you’re from\nYour year/program\nWhat you hope to get out of this course\nFind 2 things that everyone in your group has in common, that isn’t necessarily common to the rest of the class."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#course-overview-canvas-and-course-website",
+    "href": "slides/lec-0-welcome.html#course-overview-canvas-and-course-website",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Course overview: Canvas and course website",
+    "text": "Course overview: Canvas and course website\n\nCanvas will have some course materials: syllabus, lab materials, assignment submissions\nCourse website will host syllabus, slides, assignments\nLet’s take a tour!\nMore will be visible next week as first assignments are posted"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#course-toolkit",
+    "href": "slides/lec-0-welcome.html#course-toolkit",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Course toolkit",
+    "text": "Course toolkit\n\nRStudio\n\nNote: Next Tuesday in the first lab, TAs will help you download RStudio.\n\nAssignment submission and feedback: Gradescope\nDiscussion forum: (Ed Discussion link will be added soon)"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#what-have-i-gotten-myself-into",
+    "href": "slides/lec-0-welcome.html#what-have-i-gotten-myself-into",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "What have I gotten myself into?",
+    "text": "What have I gotten myself into?\n\nBIOS 600 is an introduction to “principles of statistical inference” in biostatistics that:\n\nprovides a tour of basic statistical methods commonly encountered in public health and biomedical research,\nemphasizes understanding of methods, using them to arrive at data-driven decisions, and effective communication of such results.\nUtilizes modern software such as RStudio to reproducibly examine and manipulate data to make sound scientific conclusions"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#my-goals-in-the-course",
+    "href": "slides/lec-0-welcome.html#my-goals-in-the-course",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "My goals in the course",
+    "text": "My goals in the course\n\nIntroduce you to basic biostatistics toolkit so that you can apply it to your own projects in the future, if you choose!\nBuild community!"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#activities-participate-practice-perform",
+    "href": "slides/lec-0-welcome.html#activities-participate-practice-perform",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Activities: Participate, Practice, Perform",
+    "text": "Activities: Participate, Practice, Perform\n\nParticipate: Attend and actively participate in lectures and labs, office hours\nPractice: Practice applying statistical concepts and computing with lab exercises (individual)\n\nReview course topics with occasional participation exercises, typically a few questions administered via Canvas. Annotated notes will be uploaded after class.\n\nPerform: Put together what you’ve learned to analyze real-world data\n\nHomework assignments (individual)\nThree in-class exams."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#cadence",
+    "href": "slides/lec-0-welcome.html#cadence",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Cadence",
+    "text": "Cadence\n\nLecture: Tuesday/Thursday 8:00am-9:15am. Mostly lecture, sometimes a participation activity (could be a quick survey, or an activity to apply your knowledge). Lectures will not be recorded, but slides will be posted after each lecture.\nLabs: Tutorial video and assignment will (typically) be posted Monday around noon. Start and make large progress on Tuesday in lab section, finish up by Friday 11:59pm of that week\nHWs: Posted approximately every 1-2 weeks, typically will have approximately 1 week to complete.\nExams: 3 in-class exams, more info as semester progresses."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#what-to-expect-in-lab",
+    "href": "slides/lec-0-welcome.html#what-to-expect-in-lab",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "What to expect in lab",
+    "text": "What to expect in lab\n\nLab session will be Tuesdays from 3:30-4:50, MHRC 0133, led by TA\nInstructions and tutorial video will be posted on Canvas on Monday by noon.\nI know some of you have a conflict w/ lab time. That’s okay - attendance is not required. Watch the video and work on the lab, attend other scheduled office hours if you need help. Still turn in the assignment by Friday at 11:59pm of that week."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#tips",
+    "href": "slides/lec-0-welcome.html#tips",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Tips",
+    "text": "Tips\n\nYou do not have to finish the lab during the lab session, they will always be due the following Friday at 11:59 pm.\nOne work strategy is to get through portions that you think will be most challenging (which initially might be the coding component) during lab when a TA can help you on the spot and leave the narrative writing until later.\nUse the time wisely to really learn the material and produce a quality report."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#grading",
+    "href": "slides/lec-0-welcome.html#grading",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Grading",
+    "text": "Grading\n\n\n\nCategory\nPercentage\n\n\n\n\nHomework\n30%\n\n\nLabs\n25%\n\n\nExams\n40%\n\n\nParticipation\n5%\n\n\n\nSee the course syllabus (.pdf available on Canvas) for how the final letter grade will be determined."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#textbooks",
+    "href": "slides/lec-0-welcome.html#textbooks",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Textbooks",
+    "text": "Textbooks\nRecommended: (free online)\nOpenIntro Statistics, Diez, Barr, Çetinkaya-Rundel, CreateSpace, 4th Ed. (2019)\nR for Data Science, Wickham and Grolemund, O’Reilly Media, 1st Ed. (2017)\nOptional: Principles of Biostatistics, Pagano and Gavreau, CRC Press, 2nd Ed. (2018)"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#support",
+    "href": "slides/lec-0-welcome.html#support",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Support",
+    "text": "Support\n\nAttend office hours\nAsk and answer questions on the discussion forum, Ed Discussion\nReserve email for questions on personal matters and/or grades\nAdditional support resources in the syllabus"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#announcements",
+    "href": "slides/lec-0-welcome.html#announcements",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Announcements",
+    "text": "Announcements\n\nPosted on Canvas (Announcements tool) and sent via email, be sure to check both regularly\nI’ll assume that you’ve read an announcement by the next “business” day"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#diversity-inclusion",
+    "href": "slides/lec-0-welcome.html#diversity-inclusion",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Diversity + inclusion",
+    "text": "Diversity + inclusion\nIt is my intent that students from all diverse backgrounds and perspectives be well-served by this course, that students’ learning needs be addressed both in and out of class, and that the diversity that the students bring to this class be viewed as a resource, strength and benefit.\n\nIf you have a name that differs from those that appear in your official UNC records, please let me know!\nPlease let me know your preferred pronouns, if you want. You’ll also be able to note this in the Getting to Know You survey.\nIf you feel like your performance in the class is being impacted by your experiences outside of class, please don’t hesitate to come and talk with me. I want to be a resource for you.\nIf you prefer to speak with someone outside of the course, your advisers and deans are excellent resources."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#diversity-inclusion-1",
+    "href": "slides/lec-0-welcome.html#diversity-inclusion-1",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Diversity + Inclusion",
+    "text": "Diversity + Inclusion\nI (like many people) am still in the process of learning about diverse perspectives and identities. If something was said in class (by anyone) that made you feel uncomfortable, please talk to me about it."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#course-policies-late-work",
+    "href": "slides/lec-0-welcome.html#course-policies-late-work",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Course policies: Late work",
+    "text": "Course policies: Late work\n\nHW & Labs: Deadlines are there to help you stay on track. However, I know that life happens! You have a 24-hour grace period to turn in any HW/Lab without penalty. No HW/Labs will be accepted after the 24-hour grace period, except in extenuating circumstances.\nLowest HW and Lab will be dropped.\nNo late work will be accepted for exams."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#collaboration-policy",
+    "href": "slides/lec-0-welcome.html#collaboration-policy",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Collaboration policy",
+    "text": "Collaboration policy\n\nOnly work that is clearly assigned as team work should be completed collaboratively.\nHomeworks must be completed individually. You may not directly share answers / code with others, however you are welcome to discuss the problems in general and ask for advice."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#ai-policy",
+    "href": "slides/lec-0-welcome.html#ai-policy",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "AI policy",
+    "text": "AI policy\n\nUse of artificial intelligence (AI): You should treat AI tools, such as ChatGPT and Claude, the same as other online resources.\nThere are two guiding principles that govern how you can use AI in this course:\n\n\nCognitive dimension: Working with AI should not reduce your ability to think clearly. We will practice using AI to facilitate—rather than hinder—learning.\nEthical dimension: Students using AI should be transparent about their use and make sure it aligns with academic integrity.\n\n\nMy advice: You will engage less with the material using LLMs, making it less likely you’ll remember the material.\nExams will be in class, closed book."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#ai-for-code",
+    "href": "slides/lec-0-welcome.html#ai-for-code",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "AI for code",
+    "text": "AI for code\n\nAI tools for code: You may make use of the technology for coding examples on assignments; if you do so, you must explicitly cite where you obtained the code, and share the AI prompt(s) you used.\nAny recycled code that is discovered and is not explicitly cited will be treated as plagiarism."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#no-ai-for-narrative",
+    "href": "slides/lec-0-welcome.html#no-ai-for-narrative",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "No AI for narrative",
+    "text": "No AI for narrative\n\nNo AI tools for narrative: Unless instructed otherwise, AI is not permitted for writing narrative on assignments. In general, you may use AI as a resource as you complete assignments but not to answer the exercises for you. You are ultimately responsible for the work you turn in; it should reflect your understanding of the course content."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#sharing-reusing-code-policy",
+    "href": "slides/lec-0-welcome.html#sharing-reusing-code-policy",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Sharing / reusing code policy",
+    "text": "Sharing / reusing code policy\n\nUnless explicitly stated otherwise, this course’s policy is that you may make use of any online resources (e.g. RStudio Community, StackOverflow, ChatGPT, etc.) but you must explicitly cite where you obtained any code you directly use or use as inspiration in your solution(s).\nI know that you will have access to the internet and AI in the real world. However, you are required to understand (& be able to explain) every line of code you’re turning in.\nAny recycled code that is discovered and is not explicitly cited will be treated as plagiarism, regardless of source.\n\n\n\n\n\n\n\nMost importantly…\n\n\nAsk if you’re not sure if something violates a policy!"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#three-tips-for-success",
+    "href": "slides/lec-0-welcome.html#three-tips-for-success",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Three tips for success",
+    "text": "Three tips for success\nI am here to help you succeed!\n\nAsk questions.\nDo the homework and labs.\nBe proactive, even with the small questions!"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#cultivating-a-supportive-learning-environment",
+    "href": "slides/lec-0-welcome.html#cultivating-a-supportive-learning-environment",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Cultivating a supportive learning environment",
+    "text": "Cultivating a supportive learning environment\nI want to make sure that you learn everything you were hoping to learn from this class. If this requires flexibility, please don’t hesitate to ask.\n\nYou never owe me personal information about your health (mental or physical) but you’re always welcome to talk to me. If I can’t help, I likely know someone who can.\nI want you to learn lots of things from this class, but I primarily want you to stay healthy, balanced, and grounded."
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#questions",
+    "href": "slides/lec-0-welcome.html#questions",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Questions",
+    "text": "Questions\nWhat questions do you have?"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#this-weeks-tasks",
+    "href": "slides/lec-0-welcome.html#this-weeks-tasks",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "This week’s tasks",
+    "text": "This week’s tasks\n\nRead the syllabus! (a .pdf version is available on Canvas) &lt;!– - First lab today! See you at 3:30pm in Rosenau Hall 0133.\nKeep an eye out for a Getting to Know You Survey via Canvas, I’ll send out an announcement.\n\nI’m excited to begin this statistical journey with everyone!"
+  },
+  {
+    "objectID": "slides/lec-0-welcome.html#notecard",
+    "href": "slides/lec-0-welcome.html#notecard",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Notecard",
+    "text": "Notecard\n\nWrite your name\nWhat are you excited to learn in this course?"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html",
+    "href": "slides/lec-0-welcome-html.html",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "",
+    "text": "Third-year PhD Student, Department of Biostatistics\nBS in Applied Mathematics from the University of Notre Dame, 2024\nOriginally from Bloomington, IN. He/him.\nOffice Hours: TBD and by appointment."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#welcome-meet-thomas-joyce",
+    "href": "slides/lec-0-welcome-html.html#welcome-meet-thomas-joyce",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "",
+    "text": "Third-year PhD Student, Department of Biostatistics\nBS in Applied Mathematics from the University of Notre Dame, 2024\nOriginally from Bloomington, IN. He/him.\nOffice Hours: TBD and by appointment."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#meet-the-tas",
+    "href": "slides/lec-0-welcome-html.html#meet-the-tas",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Meet the TAs",
+    "text": "Meet the TAs\n\nWill lead lab sessions, Tuesdays 3:30-4:50, Rosenau Hall 0133\nAdditional TA office hours listed on syllabus."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#check-out-ed-discussion",
+    "href": "slides/lec-0-welcome-html.html#check-out-ed-discussion",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Check out Ed Discussion",
+    "text": "Check out Ed Discussion\n\nThis semester, you can ask questions about the class in our discussion forum, (Ed Discussion link will be added soon)\nThe link to join will also be posted on our home page in Canvas.\nTake a moment to introduce yourself in the forum! Name, Year + Program, and a fun fact about yourself."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#meet-each-other",
+    "href": "slides/lec-0-welcome-html.html#meet-each-other",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Meet each other",
+    "text": "Meet each other\nIn groups of 4, share\n\nWhere you’re from\nYour year/program\nWhat you hope to get out of this course\nFind 2 things that everyone in your group has in common, that isn’t necessarily common to the rest of the class."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#course-overview-canvas-and-course-website",
+    "href": "slides/lec-0-welcome-html.html#course-overview-canvas-and-course-website",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Course overview: Canvas and course website",
+    "text": "Course overview: Canvas and course website\n\nCanvas will have some course materials: syllabus, lab materials, assignment submissions\nCourse website will host syllabus, slides, assignments\nLet’s take a tour!\nMore will be visible next week as first assignments are posted"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#course-toolkit",
+    "href": "slides/lec-0-welcome-html.html#course-toolkit",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Course toolkit",
+    "text": "Course toolkit\n\nRStudio\n\nNote: Next Tuesday in the first lab, TAs will help you download RStudio.\n\nAssignment submission and feedback: Gradescope\nDiscussion forum: (Ed Discussion link will be added soon)"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#what-have-i-gotten-myself-into",
+    "href": "slides/lec-0-welcome-html.html#what-have-i-gotten-myself-into",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "What have I gotten myself into?",
+    "text": "What have I gotten myself into?\n\nBIOS 600 is an introduction to “principles of statistical inference” in biostatistics that:\n\nprovides a tour of basic statistical methods commonly encountered in public health and biomedical research,\nemphasizes understanding of methods, using them to arrive at data-driven decisions, and effective communication of such results.\nUtilizes modern software such as RStudio to reproducibly examine and manipulate data to make sound scientific conclusions"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#my-goals-in-the-course",
+    "href": "slides/lec-0-welcome-html.html#my-goals-in-the-course",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "My goals in the course",
+    "text": "My goals in the course\n\nIntroduce you to basic biostatistics toolkit so that you can apply it to your own projects in the future, if you choose!\nBuild community!"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#activities-participate-practice-perform",
+    "href": "slides/lec-0-welcome-html.html#activities-participate-practice-perform",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Activities: Participate, Practice, Perform",
+    "text": "Activities: Participate, Practice, Perform\n\nParticipate: Attend and actively participate in lectures and labs, office hours\nPractice: Practice applying statistical concepts and computing with lab exercises (individual)\n\nReview course topics with occasional participation exercises, typically a few questions administered via Canvas. Annotated notes will be uploaded after class.\n\nPerform: Put together what you’ve learned to analyze real-world data\n\nHomework assignments (individual)\nThree in-class exams."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#cadence",
+    "href": "slides/lec-0-welcome-html.html#cadence",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Cadence",
+    "text": "Cadence\n\nLecture: Tuesday/Thursday 8:00am-9:15am. Mostly lecture, sometimes a participation activity (could be a quick survey, or an activity to apply your knowledge). Lectures will not be recorded, but slides will be posted after each lecture.\nLabs: Tutorial video and assignment will (typically) be posted Monday around noon. Start and make large progress on Tuesday in lab section, finish up by Friday 11:59pm of that week\nHWs: Posted approximately every 1-2 weeks, typically will have approximately 1 week to complete.\nExams: 3 in-class exams, more info as semester progresses."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#what-to-expect-in-lab",
+    "href": "slides/lec-0-welcome-html.html#what-to-expect-in-lab",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "What to expect in lab",
+    "text": "What to expect in lab\n\nLab session will be Tuesdays from 3:30-4:50, MHRC 0133, led by TA\nInstructions and tutorial video will be posted on Canvas on Monday by noon.\nI know some of you have a conflict w/ lab time. That’s okay - attendance is not required. Watch the video and work on the lab, attend other scheduled office hours if you need help. Still turn in the assignment by Friday at 11:59pm of that week."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#tips",
+    "href": "slides/lec-0-welcome-html.html#tips",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Tips",
+    "text": "Tips\n\nYou do not have to finish the lab during the lab session, they will always be due the following Friday at 11:59 pm.\nOne work strategy is to get through portions that you think will be most challenging (which initially might be the coding component) during lab when a TA can help you on the spot and leave the narrative writing until later.\nUse the time wisely to really learn the material and produce a quality report."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#grading",
+    "href": "slides/lec-0-welcome-html.html#grading",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Grading",
+    "text": "Grading\n\n\n\nCategory\nPercentage\n\n\n\n\nHomework\n30%\n\n\nLabs\n25%\n\n\nExams\n40%\n\n\nParticipation\n5%\n\n\n\nSee the course syllabus (.pdf available on Canvas) for how the final letter grade will be determined."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#textbooks",
+    "href": "slides/lec-0-welcome-html.html#textbooks",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Textbooks",
+    "text": "Textbooks\nRecommended: (free online)\nOpenIntro Statistics, Diez, Barr, Çetinkaya-Rundel, CreateSpace, 4th Ed. (2019)\nR for Data Science, Wickham and Grolemund, O’Reilly Media, 1st Ed. (2017)\nOptional: Principles of Biostatistics, Pagano and Gavreau, CRC Press, 2nd Ed. (2018)"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#support",
+    "href": "slides/lec-0-welcome-html.html#support",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Support",
+    "text": "Support\n\nAttend office hours\nAsk and answer questions on the discussion forum, Ed Discussion\nReserve email for questions on personal matters and/or grades\nAdditional support resources in the syllabus"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#announcements",
+    "href": "slides/lec-0-welcome-html.html#announcements",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Announcements",
+    "text": "Announcements\n\nPosted on Canvas (Announcements tool) and sent via email, be sure to check both regularly\nI’ll assume that you’ve read an announcement by the next “business” day"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#diversity-inclusion",
+    "href": "slides/lec-0-welcome-html.html#diversity-inclusion",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Diversity + inclusion",
+    "text": "Diversity + inclusion\nIt is my intent that students from all diverse backgrounds and perspectives be well-served by this course, that students’ learning needs be addressed both in and out of class, and that the diversity that the students bring to this class be viewed as a resource, strength and benefit.\n\nIf you have a name that differs from those that appear in your official UNC records, please let me know!\nPlease let me know your preferred pronouns, if you want. You’ll also be able to note this in the Getting to Know You survey.\nIf you feel like your performance in the class is being impacted by your experiences outside of class, please don’t hesitate to come and talk with me. I want to be a resource for you.\nIf you prefer to speak with someone outside of the course, your advisers and deans are excellent resources."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#diversity-inclusion-1",
+    "href": "slides/lec-0-welcome-html.html#diversity-inclusion-1",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Diversity + Inclusion",
+    "text": "Diversity + Inclusion\nI (like many people) am still in the process of learning about diverse perspectives and identities. If something was said in class (by anyone) that made you feel uncomfortable, please talk to me about it."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#course-policies-late-work",
+    "href": "slides/lec-0-welcome-html.html#course-policies-late-work",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Course policies: Late work",
+    "text": "Course policies: Late work\n\nHW & Labs: Deadlines are there to help you stay on track. However, I know that life happens! You have a 24-hour grace period to turn in any HW/Lab without penalty. No HW/Labs will be accepted after the 24-hour grace period, except in extenuating circumstances.\nLowest HW and Lab will be dropped.\nNo late work will be accepted for exams."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#collaboration-policy",
+    "href": "slides/lec-0-welcome-html.html#collaboration-policy",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Collaboration policy",
+    "text": "Collaboration policy\n\nOnly work that is clearly assigned as team work should be completed collaboratively.\nHomeworks must be completed individually. You may not directly share answers / code with others, however you are welcome to discuss the problems in general and ask for advice."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#ai-policy",
+    "href": "slides/lec-0-welcome-html.html#ai-policy",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "AI policy",
+    "text": "AI policy\n\nUse of artificial intelligence (AI): You should treat AI tools, such as ChatGPT and Claude, the same as other online resources.\nThere are two guiding principles that govern how you can use AI in this course:\n\n\nCognitive dimension: Working with AI should not reduce your ability to think clearly. We will practice using AI to facilitate—rather than hinder—learning.\nEthical dimension: Students using AI should be transparent about their use and make sure it aligns with academic integrity.\n\n\nMy advice: You will engage less with the material using LLMs, making it less likely you’ll remember the material.\nExams will be in class, closed book."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#ai-for-code",
+    "href": "slides/lec-0-welcome-html.html#ai-for-code",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "AI for code",
+    "text": "AI for code\n\nAI tools for code: You may make use of the technology for coding examples on assignments; if you do so, you must explicitly cite where you obtained the code, and share the AI prompt(s) you used.\nAny recycled code that is discovered and is not explicitly cited will be treated as plagiarism."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#no-ai-for-narrative",
+    "href": "slides/lec-0-welcome-html.html#no-ai-for-narrative",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "No AI for narrative",
+    "text": "No AI for narrative\n\nNo AI tools for narrative: Unless instructed otherwise, AI is not permitted for writing narrative on assignments. In general, you may use AI as a resource as you complete assignments but not to answer the exercises for you. You are ultimately responsible for the work you turn in; it should reflect your understanding of the course content."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#sharing-reusing-code-policy",
+    "href": "slides/lec-0-welcome-html.html#sharing-reusing-code-policy",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Sharing / reusing code policy",
+    "text": "Sharing / reusing code policy\n\nUnless explicitly stated otherwise, this course’s policy is that you may make use of any online resources (e.g. RStudio Community, StackOverflow, ChatGPT, etc.) but you must explicitly cite where you obtained any code you directly use or use as inspiration in your solution(s).\nI know that you will have access to the internet and AI in the real world. However, you are required to understand (& be able to explain) every line of code you’re turning in.\nAny recycled code that is discovered and is not explicitly cited will be treated as plagiarism, regardless of source.\n\n\n\n\n\n\n\nMost importantly…\n\n\n\nAsk if you’re not sure if something violates a policy!"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#three-tips-for-success",
+    "href": "slides/lec-0-welcome-html.html#three-tips-for-success",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Three tips for success",
+    "text": "Three tips for success\nI am here to help you succeed!\n\nAsk questions.\nDo the homework and labs.\nBe proactive, even with the small questions!"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#cultivating-a-supportive-learning-environment",
+    "href": "slides/lec-0-welcome-html.html#cultivating-a-supportive-learning-environment",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Cultivating a supportive learning environment",
+    "text": "Cultivating a supportive learning environment\nI want to make sure that you learn everything you were hoping to learn from this class. If this requires flexibility, please don’t hesitate to ask.\n\nYou never owe me personal information about your health (mental or physical) but you’re always welcome to talk to me. If I can’t help, I likely know someone who can.\nI want you to learn lots of things from this class, but I primarily want you to stay healthy, balanced, and grounded."
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#questions",
+    "href": "slides/lec-0-welcome-html.html#questions",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Questions",
+    "text": "Questions\nWhat questions do you have?"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#this-weeks-tasks",
+    "href": "slides/lec-0-welcome-html.html#this-weeks-tasks",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "This week’s tasks",
+    "text": "This week’s tasks\n\nRead the syllabus! (a .pdf version is available on Canvas) &lt;!– - First lab today! See you at 3:30pm in Rosenau Hall 0133.\nKeep an eye out for a Getting to Know You Survey via Canvas, I’ll send out an announcement.\n\nI’m excited to begin this statistical journey with everyone!"
+  },
+  {
+    "objectID": "slides/lec-0-welcome-html.html#notecard",
+    "href": "slides/lec-0-welcome-html.html#notecard",
+    "title": "Lec 0: Welcome + Course overview!",
+    "section": "Notecard",
+    "text": "Notecard\n\nWrite your name\nWhat are you excited to learn in this course?"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "BIOS.600.001.SP27",
+    "section": "",
+    "text": "Hello! Welcome to BIOS 600: Principles of Statistical Inference, Section 1, Spring 2027. I am Thomas Joyce, a Biostatistics PhD Student at UNC-Chapel Hill and your course instructor.\nThis is the webpage for the course. The Canvas page will mainly be used to accept assignment submissions, host instructional lab videos, and store grading information.\nI’ll be updating this website throughout the semester with slides and assignments for each week, along with any updates or changes to the schedule and course material.\nWhere to find/submit materials/assignments:\n\nHomework assignments: posted on the course website (here). Organized by week in the weekly table.\nSubmitting homework assignments: course Canvas page -&gt; Gradescope 1.3 tab\nLab assignments and templates: posted on the course website (here). Organized by week in the weekly table.\nLab videos: course Canvas page -&gt; Panopto -&gt; Lab recordings\nSubmitting labs: course Canvas page -&gt; Gradescope 1.3 tab\nSubmitting participation exercises: course Canvas page -&gt; Assignments tab\n\nHere is the course schedule:\nWeek 0\n\n\n\nTopic\nSlides\nAssignments\nLab\n\n\n\n\nLecture 0: Welcome!\nslide view\nscreen readable"
+  }
+]
